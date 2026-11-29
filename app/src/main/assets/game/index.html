@@ -73,7 +73,29 @@
       </div>
     </div>
 
-    <div id="boot">LOADING…</div>
+    <div id="boot" aria-label="Loading">
+      <svg class="boot-logo" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mario Kart">
+        <defs>
+          <clipPath id="boot-mk-upper"><polygon points="0,0 256,0 256,118 0,158"/></clipPath>
+          <clipPath id="boot-mk-lower"><polygon points="0,170 256,130 256,256 0,256"/></clipPath>
+        </defs>
+        <rect x="12" y="12" width="232" height="232" rx="44" fill="#0E1629"/>
+        <g clip-path="url(#boot-mk-upper)" fill="#E62E2D">
+          <path d="M36,204 L36,52 L60,52 L82,102 L104,52 L128,52 L128,204 L104,204 L104,112 L82,158 L60,112 L60,204 Z"/>
+          <rect x="142" y="52" width="24" height="152"/>
+          <polygon points="166,126 166,100 198,52 224,52 178,126"/>
+          <polygon points="166,126 178,126 224,204 198,204 166,152"/>
+        </g>
+        <g clip-path="url(#boot-mk-lower)" transform="translate(-4, 0)">
+          <path fill="#F5C842" d="M36,204 L36,52 L60,52 L82,102 L104,52 L128,52 L128,204 L104,204 L104,112 L82,158 L60,112 L60,204 Z"/>
+          <rect fill="#FFFFFF" x="142" y="52" width="24" height="152"/>
+          <polygon fill="#FFFFFF" points="166,126 166,100 198,52 224,52 178,126"/>
+          <polygon fill="#FFFFFF" points="166,126 178,126 224,204 198,204 166,152"/>
+        </g>
+        <polygon points="24,162 232,122 232,129 24,169" fill="#00D4FF"/>
+      </svg>
+      <div class="boot-credit">DEVELOPED BY MD MIZAN</div>
+    </div>
     <div id="topline">
       <div id="brand-tag">MARIO KART</div>
       <div id="topline-actions">
