@@ -363,9 +363,9 @@ export function buildGLBKart(id, kartGltf, charGltf, customScale = null, tint = 
     if (staticDriver) staticDriver.visible = false;
   }
 
-  // Scale and orient kart chassis: split GLBs face +Z and rotate Math.PI; source GLBs already face -Z at scale 1.0
+  // Scale and orient kart chassis: all kart GLBs face +Z, so rotate Math.PI to face the game forward (-Z); source GLBs use scale 1.0
   kartScene.scale.setScalar(customScale || (isSourceModel ? 1.0 : spec.scale));
-  kartScene.rotation.y = isSourceModel ? 0 : Math.PI;
+  kartScene.rotation.y = Math.PI;
   root.add(kartScene);
   root.updateMatrixWorld(true);
 

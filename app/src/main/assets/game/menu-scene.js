@@ -438,7 +438,7 @@ export class MenuScene {
       }
 
       // Initial orientation: angled slightly towards camera
-      this.showcaseModel.rotation.y = 0.25;
+      this.showcaseModel.rotation.y = Math.PI + 0.25;
 
       this.root.add(this.showcaseModel);
       return this.showcaseModel;
