@@ -28,7 +28,7 @@
 </div>
 
 > [!TIP]
-> **100% Self-Contained Offline Racing!** Mario Kart (`com.mizan.mariokart`, v`1.3.0`) bundles all 3D GLB courses, karts, 104-cue sampled OGG audio, and custom racing fonts directly inside the APK via Android `WebViewAssetLoader` — zero network requests, zero accounts, and instant sensor-landscape play on mobile and Android TV. [Build & install in under 60 seconds](#-quick-start).
+> **100% Self-Contained Offline Racing!** Mario Kart (`com.mizan.mariokart`, `v1.5`) bundles all 3D GLB courses, karts, 104-cue sampled OGG audio, and custom racing fonts directly inside the APK via Android `WebViewAssetLoader` — zero network requests, zero accounts, and instant sensor-landscape play on mobile and Android TV. [Build & install in under 60 seconds](#-quick-start).
 
 ---
 
